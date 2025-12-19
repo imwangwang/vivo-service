@@ -1,0 +1,100 @@
+package com.vivo.services.nps.statistics;
+
+import com.vivo.services.autorecover.HomeKeyTracker;
+import java.util.Objects;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* loaded from: classes.dex */
+public class HomeExceptionInfo extends FwNpsStatsInfo {
+    private static final int EXCEPTION_TYPE = 401;
+    public static final String GESTURE_HOME_KEY = "homekey";
+    private static final int SUB_TYPE = 5;
+    private static final String TAG_DEBUG_STATUS = "debug_status";
+    private static final String TAG_EXCEPTION_GESTURE = "exp_trigger_type";
+    private static final String TAG_EXCEPTION_PACKAGE = "exp_package";
+    private static final String TAG_EXCEPTION_WINDOW = "exp_window";
+    private static final String TAG_EXCEPTION_WINDOW_SIZE = "exp_window_size";
+    private static final String TAG_EXCEPTION_WINDOW_TYPE = "exp_window_type";
+    private static final String TAG_MONKEY_STATUS = "monkey_status";
+    private static final String TAG_NAVIGATION_MODE = "navigation_mode";
+    private static final int VERSION = 4;
+    protected String mDebugStatus;
+    protected String mExceptionGesture;
+    protected String mExceptionPackage;
+    protected String mExceptionWindow;
+    protected String mExceptionWindowSize;
+    protected String mExceptionWindowType;
+    protected boolean mMonkeyStatus;
+    private int mNavigationMode;
+
+    public HomeExceptionInfo() {
+        this.mVersion = 4;
+        this.mExceptionSubType = 5;
+        this.mExceptionType = EXCEPTION_TYPE;
+        this.mReason = HomeKeyTracker.INTERCEPT_REASON_UNKNOWN;
+        this.mExceptionGesture = GESTURE_HOME_KEY;
+    }
+
+    public void setExceptionPackage(String exceptionPackage) {
+        this.mExceptionPackage = exceptionPackage;
+    }
+
+    public String getExceptionPackage() {
+        return this.mExceptionPackage;
+    }
+
+    public void setExceptionWindow(String exceptionWindow) {
+        this.mExceptionWindow = exceptionWindow;
+    }
+
+    public void setExceptionWindowType(String exceptionWindowType) {
+        this.mExceptionWindowType = exceptionWindowType;
+    }
+
+    public void setExceptionWindowSize(String exceptionWindowSize) {
+        this.mExceptionWindowSize = exceptionWindowSize;
+    }
+
+    public void setExceptionGesture(String gesture) {
+        this.mExceptionGesture = gesture;
+    }
+
+    public void setMonkeyStatus(boolean monkeyStatus) {
+        this.mMonkeyStatus = monkeyStatus;
+    }
+
+    public void setDebugStatus(String debugStatus) {
+        this.mDebugStatus = debugStatus;
+    }
+
+    public void setNavigationMode(int navigationMode) {
+        this.mNavigationMode = navigationMode;
+    }
+
+    @Override // com.vivo.services.nps.statistics.FwNpsStatsInfo
+    protected void appendPrivateInfo(JSONObject jsonObject) throws JSONException {
+        jsonObject.put(TAG_EXCEPTION_PACKAGE, this.mExceptionPackage);
+        jsonObject.put(TAG_EXCEPTION_WINDOW, this.mExceptionWindow);
+        jsonObject.put(TAG_EXCEPTION_WINDOW_TYPE, this.mExceptionWindowType);
+        jsonObject.put(TAG_EXCEPTION_WINDOW_SIZE, this.mExceptionWindowSize);
+        jsonObject.put(TAG_EXCEPTION_GESTURE, this.mExceptionGesture);
+        jsonObject.put(TAG_MONKEY_STATUS, this.mMonkeyStatus);
+        jsonObject.put(TAG_DEBUG_STATUS, this.mDebugStatus);
+        jsonObject.put(TAG_NAVIGATION_MODE, this.mNavigationMode);
+    }
+
+    @Override // com.vivo.services.nps.statistics.FwNpsStatsInfo
+    public String toString() {
+        return "HomeKeyExceptionInfo{mExceptionPackage='" + this.mExceptionPackage + "', mExceptionWindow='" + this.mExceptionWindow + "', mExceptionWindowType='" + this.mExceptionWindowType + "', mExceptionWindowSize='" + this.mExceptionWindowSize + "', mExceptionGesture='" + this.mExceptionGesture + "', mMonkeyStatus=" + this.mMonkeyStatus + ", mDebugStatus='" + this.mDebugStatus + "', mExceptionType=" + this.mExceptionType + ", mExceptionSubType=" + this.mExceptionSubType + ", mVersion=" + this.mVersion + ", mOccurredTime=" + this.mOccurredTime + ", mTimes=" + this.mTimes + ", mReason='" + this.mReason + "', mNavigationMode='" + this.mNavigationMode + "'}";
+    }
+
+    @Override // com.vivo.services.nps.statistics.FwNpsStatsInfo
+    public boolean isSameException(FwNpsStatsInfo o) {
+        if (!(o instanceof HomeExceptionInfo)) {
+            return false;
+        }
+        HomeExceptionInfo that = (HomeExceptionInfo) o;
+        return Objects.equals(this.mReason, that.mReason) && Objects.equals(this.mExceptionGesture, that.mExceptionGesture) && Objects.equals(this.mExceptionWindow, that.mExceptionWindow);
+    }
+}

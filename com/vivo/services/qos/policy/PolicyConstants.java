@@ -1,0 +1,50 @@
+package com.vivo.services.qos.policy;
+
+/* loaded from: classes.dex */
+public class PolicyConstants {
+    public static final int DOWN_PRE_START_APP = 0;
+    public static final int POLICY_ID_ANR = 9;
+    public static final int POLICY_ID_AOD = 5;
+    public static final int POLICY_ID_APP_BIG_DATA = 28;
+    public static final int POLICY_ID_APP_BOOST = 22;
+    public static final int POLICY_ID_BOOT_UP = 16;
+    public static final int POLICY_ID_CAR_NET = 23;
+    public static final int POLICY_ID_CGROUP = 14;
+    public static final int POLICY_ID_CONSECUTIVE_FRAME = 33;
+    public static final int POLICY_ID_CPU_AFFINITY = 10;
+    public static final int POLICY_ID_CPU_FREQ = 11;
+    public static final int POLICY_ID_CPU_LIMIT = 6;
+    public static final int POLICY_ID_DELAY_GC = 2;
+    public static final int POLICY_ID_DELAY_PROCESS_START = 3;
+    public static final int POLICY_ID_DEX2OAT = 8;
+    public static final int POLICY_ID_DEX_OPTIMIZER = 17;
+    public static final int POLICY_ID_FREEZER = 12;
+    public static final int POLICY_ID_GPU = 24;
+    public static final int POLICY_ID_GPU_FREQ = 29;
+    public static final int POLICY_ID_IO_PRELOAD = 15;
+    public static final int POLICY_ID_MULTI_WINDOW = 27;
+    public static final int POLICY_ID_PRE_START_APP = 19;
+    public static final int POLICY_ID_QOS = 1;
+    public static final int POLICY_ID_RT = 7;
+    public static final int POLICY_ID_SLIDE = 26;
+    public static final int POLICY_ID_SVP = 13;
+    public static final int POLICY_ID_SYNC_STATE_GAME_WATCH = 20;
+    public static final int POLICY_ID_SYNC_STATE_KERNEL = 18;
+    public static final int POLICY_ID_SYNC_STATE_OTHER_MODULES = 21;
+    public static final int POLICY_ID_SYNC_STATE_PIVOT = 30;
+    public static final int POLICY_ID_SYNC_STATE_RMS = 4;
+    public static final int POLICY_ID_UI_FIRST = 25;
+    public static final int POLICY_ID_UNISOC = 31;
+    public static final String PRE_START_DOWN = "preStart_down";
+    public static final String PRE_START_UP = "preStart_up";
+    public static final int STATE_TO_GAME_WATCH_VIRTUAL_DISPLAY = 23;
+    public static final int STATE_TO_GAME_WATCH_WINDOW_STATE = 22;
+    public static final int STATE_TO_RMS_CONTINUE_START_EXIT = 23;
+    public static final int STATE_TO_RMS_WINDOW_STATE = 22;
+    public static final int UNI_STATE_ID_GROUP_CHANGE = 3;
+    public static final int UNI_STATE_ID_PRELOAD_START = 0;
+    public static final int UNI_STATE_ID_PROCESS_DIED = 2;
+    public static final int UNI_STATE_ID_REFRESH_RATE = 4;
+    public static final int UNI_STATE_ID_START_HOME_ACTIVITY = 1;
+    public static final int UP_PRE_START_APP = 1;
+}

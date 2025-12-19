@@ -1,0 +1,70 @@
+package vendor.vivoservices.x.com.google.common.collect;
+
+import java.util.NoSuchElementException;
+import java.util.Queue;
+import vendor.vivoservices.x.javax.annotation.CheckForNull;
+
+@ElementTypesAreNonnullByDefault
+/* loaded from: classes2.dex */
+public abstract class ForwardingQueue<E> extends ForwardingCollection<E> implements Queue<E> {
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // vendor.vivoservices.x.com.google.common.collect.ForwardingCollection, vendor.vivoservices.x.com.google.common.collect.ForwardingObject
+    public abstract Queue<E> delegate();
+
+    protected ForwardingQueue() {
+    }
+
+    public boolean offer(@ParametricNullness E o) {
+        return delegate().offer(o);
+    }
+
+    @Override // java.util.Queue
+    @CheckForNull
+    public E poll() {
+        return delegate().poll();
+    }
+
+    @Override // java.util.Queue
+    @ParametricNullness
+    public E remove() {
+        return delegate().remove();
+    }
+
+    @Override // java.util.Queue
+    @CheckForNull
+    public E peek() {
+        return delegate().peek();
+    }
+
+    @Override // java.util.Queue
+    @ParametricNullness
+    public E element() {
+        return delegate().element();
+    }
+
+    protected boolean standardOffer(@ParametricNullness E e) {
+        try {
+            return add(e);
+        } catch (IllegalStateException e2) {
+            return false;
+        }
+    }
+
+    @CheckForNull
+    protected E standardPeek() {
+        try {
+            return element();
+        } catch (NoSuchElementException e) {
+            return null;
+        }
+    }
+
+    @CheckForNull
+    protected E standardPoll() {
+        try {
+            return remove();
+        } catch (NoSuchElementException e) {
+            return null;
+        }
+    }
+}

@@ -1,0 +1,55 @@
+package com.vivo.services.rms;
+
+/* loaded from: classes.dex */
+public class ProcessList {
+    public static final int BACKUP_APP_ADJ = 300;
+    public static final int CACHED_APP_MAX_ADJ = 999;
+    public static final int CACHED_APP_MIN_ADJ = 900;
+    public static final int CONTENT_PROVIDER_RETAIN_TIME = 20000;
+    public static final int FG_SERVICE_APP_ADJ = 210;
+    public static final int FIRST_AI_PRELOAD_APP_ADJ = 790;
+    public static final int FIRST_NORMAL_PREVIOUS_APP_ADJ = 704;
+    public static final int FIRST_UI_PRELOAD_APP_ADJ = 780;
+    public static final int FIRST_VERY_PREVIOUS_APP_ADJ = 430;
+    public static final int FOREGROUND_APP_ADJ = 0;
+    public static final int HARD_PROTECT_PROCESS_ADJ = 150;
+    public static final int HEAVY_WEIGHT_APP_ADJ = 400;
+    public static final int HOME_APP_ADJ = 600;
+    public static final int INVALID_ADJ = -10000;
+    public static final int LAST_AI_PRELOAD_APP_ADJ = 799;
+    public static final int LAST_NORMAL_PREVIOUS_APP_ADJ = 778;
+    public static final int LAST_UI_PRELOAD_APP_ADJ = 789;
+    public static final byte LMK_GETKILLCNT = 4;
+    public static final byte LMK_PROCPRIO = 1;
+    public static final byte LMK_PROCPURGE = 3;
+    public static final byte LMK_PROCREMOVE = 2;
+    public static final byte LMK_TARGET = 0;
+    public static final int NATIVE_ADJ = -1000;
+    public static final int NORMAL_PROTECT_PROCESS_ADJ = 480;
+    public static final int PERCEPTIBLE_APP_ADJ = 200;
+    public static final int PERCEPTIBLE_RECENT_FOREGROUND_APP_ADJ = 50;
+    public static final int PERSISTENT_PROC_ADJ = -800;
+    public static final int PERSISTENT_SERVICE_ADJ = -700;
+    public static final int PRELOAD_RANGE = 9;
+    public static final int PREVIOUS_APP_ADJ = 700;
+    public static final int PROTECT_ACTIVITY_ADJ = 455;
+    public static final int PROTECT_GAME_ADJ = 460;
+    public static final int PROTECT_SERVICE_ADJ = 450;
+    public static final int SCHED_GROUP_BACKGROUND = 0;
+    public static final int SCHED_GROUP_DEFAULT = 2;
+    public static final int SCHED_GROUP_RESTRICTED = 1;
+    public static final int SCHED_GROUP_TOP_APP = 3;
+    public static final int SCHED_GROUP_TOP_APP_BOUND = 4;
+    public static final int SECOND_VERY_PREVIOUS_APP_ADJ = 435;
+    public static final int SERVICE_ADJ = 500;
+    public static final int SERVICE_B_ADJ = 800;
+    public static final int STRONG_PROTECT_PROCESS_ADJ = 300;
+    public static final int SYSTEM_ADJ = -900;
+    public static final int UNKNOWN_ADJ = 1001;
+    public static final int VALID_FLOOR_ADJ = 1002;
+    public static final int VISIBLE_APP_ADJ = 100;
+    public static final int VISIBLE_APP_LAYER_MAX = 99;
+    public static final int WEAK_PROTECT_PROCESS_ADJ = 520;
+    public static final int WORKING_STATE_APP_ADJ = 205;
+    public static final int WORKING_STATE_FG_SERVICE_APP_ADJ = 200;
+}
